@@ -1,0 +1,11 @@
+{
+    "name": "Blockchain Certificate",
+    "description": "This is a digital certificate stored on the blockchain.",
+    "image": "ipfs://bafybeifao6nfiupywbgnczhao3yv44tz4cvreeyaetigtwrnonjkl7bof4",  
+    "attributes": [
+      { "trait_type": "Issued By", "value": "VNR VJIET" },
+      { "trait_type": "Student Name", "value": "Chinna" },
+      { "trait_type": "Course", "value": "B.Tech CSE" }
+    ]
+  }
+  

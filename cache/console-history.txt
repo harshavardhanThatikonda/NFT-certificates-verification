@@ -1,0 +1,53 @@
+globalThis.tx = await nftCert.issueCertificate(globalThis.recipient, globalThis.metadataURI, globalThis.details);
+const tx = await nftCert.issueCertificate(globalThis.recipient, globalThis.metadataURI, globalThis.details);
+globalThis.details = "Certificate of Completion - Blockchain Basics - Issued by XYZ Institute on 2025-03-29";
+globalThis.metadataURI = "ipfs://bafkreiea4n66z6uypmjqprhwup2lhhoorkmhtrvvq46iqcimxg4cnhuxd4";
+globalThis.recipient = "0x621c46aA140564633B734c24a7D0cD05A827dF34";
+let recipient = "0x621c46aA140564633B734c24a7D0cD05A827dF34";
+await tx.wait();
+const tx = await nftCertWithSigner.issueCertificate(recipient, metadataURI, details);
+const nftCertWithSigner = nftCert.connect(signer);
+const [signer] = await ethers.getSigners();
+recipient = "0x621c46aA140564633B734c24a7D0cD05A827dF34";
+const nftCertWithSigner = nftCert.connect(signer); 
+const signer = await ethers.provider.getSigner();  
+const details = "Certificate of Completion - Blockchain Basics - Issued by XYZ Institute on 2025-03-29";
+const metadataURI = "ipfs://bafkreiea4n66z6uypmjqprhwup2lhhoorkmhtrvvq46iqcimxg4cnhuxd4";
+const recipient = "0x621c46aA140564633B734c24a7D0cD05A827dF34"; 
+console.log(nftCert.interface.fragments.find(f => f.name === "issueCertificate"));
+console.log("NFT Minted! Transaction Hash:", tx.hash);
+await tx.wait();
+const tx = await nftCert.issueCertificate(recipient, metadataURI);
+console.log("NFT Minted! Transaction Hash:", tx.hash);
+await tx.wait();
+const tx = await nftCert.issueCertificate(recipient, metadataURI);
+const metadataURI = "ipfs://bafkreiea4n66z6uypmjqprhwup2lhhoorkmhtrvvq46iqcimxg4cnhuxd4";
+const recipient = "0x621c46aA140564633B734c24a7D0cD05A827dF34";
+console.log(nftCert.interface.fragments.map(f => f.name));
+console.log("Contract Functions:", Object.keys(nftCert));
+console.log("Deployed Contract Address:", nftCert.target);
+const metadataURI = "ipfs://bafkreiea4n66z6uypmjqprhwup2lhhoorkmhtrvvq46iqcimxg4cnhuxd4";
+console.log(nftCert);
+let nftCert = await ethers.getContractAt("NFTCertificate", "0x2eD1E4D39d2B23bB0d98D7425f5C8A907221e37D");
+let nftCert = await ethers.getContractAt("NFTCertificate", "DEPLOYED_CONTRACT_ADDRESS");
+console.log("Contract Owner:", owner);
+let owner = await nftCert.owner();
+console.log("Contract deployed at:", await nftCert.getAddress());
+globalThis.contract = await NFTCertificate.attach("0x29288A551387821b1D5Bb22C26eE4C9E2a6CF916");
+globalThis.NFTCertificate = await ethers.getContractFactory("NFTCertificate");
+let NFTCertificate = await ethers.getContractFactory("NFTCertificate");
+const contract = await NFTCertificate.attach("0x29288A551387821b1D5Bb22C26eE4C9E2a6CF916");
+const NFTCertificate = await ethers.getContractFactory("NFTCertificate");
+const { ethers } = require("hardhat");
+console.log(contract);
+const contract = await NFTCertificate.attach("0x29288A551387821b1D5Bb22C26eE4C9E2a6CF916");
+console.log(NFTCertificate); 
+const NFTCertificate = await ethers.getContractFactory("NFTCertificate");
+quit
+exit
+clr
+clrscr
+clear
+const NFTCertificate = await ethers.getContractFactory("NFTCertificate");
+const contract = await NFTCertificate.attach("0x29288A551387821b1D5Bb22C26eE4C9E2a6CF916");
+const NFTCertificate = await ethers.getContractFactory("NFTCertificate");
